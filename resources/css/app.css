@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --ink-900: #0b1220;
+        --ink-700: #25324a;
+        --stone-100: #f5f6f8;
+        --stone-200: #eceff3;
+        --cyan-500: #2dc4c1;
+        --amber-500: #f4b740;
+    }
+
+    body {
+        font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+        color: var(--ink-900);
+        background: linear-gradient(120deg, #f8fbff 0%, #f4f4f1 48%, #eef7f6 100%);
+        min-height: 100vh;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        font-family: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, sans-serif;
+        letter-spacing: -0.02em;
+    }
+}
